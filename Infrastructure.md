@@ -1,6 +1,6 @@
 ## Kafka Event Topics
 
-### announcements topic
+### Announcements topic
 
 The announcements holds all the events produced by the announcement extractor. Each message in a Kafka topic consist of a key and value.
 
